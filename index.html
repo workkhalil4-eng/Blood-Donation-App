@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قطرة دم | منصة التبرع بالدم</title>
+  <meta name="description" content="منصة قطرة دم - سجّل كمتبرع أو ابحث عن متبرع من فصيلة دمك. معاً ننقذ أرواحاً." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-drop">🩸</span>
+        <span class="logo-text">قطرة <span class="logo-accent">دم</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+        <li><a href="#how-it-works" class="nav-link">كيف يعمل؟</a></li>
+        <li><a href="#blood-types" class="nav-link">فصائل الدم</a></li>
+        <li><a href="#donors" class="nav-link">المتبرعون</a></li>
+        <li><a href="#requests" class="nav-link">الطلبات</a></li>
+        <li><a href="#faq" class="nav-link">أسئلة شائعة</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-request" onclick="openModal('requestModal')">🆘 طلب دم</button>
+        <button class="btn-donate" onclick="openModal('donateModal')">❤️ تبرع الآن</button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>تبرعك ينقذ حياة</span>
+      </div>
+      <h1 class="hero-title">
+        كن <span class="gradient-text">البطل</span> الذي<br />
+        ينقذ <span class="gradient-text">الأرواح</span>
+      </h1>
+      <p class="hero-subtitle">
+        كل <strong>3 ثوانٍ</strong> يحتاج شخص ما إلى الدم.<br />
+        قطرة دم منك قد تُعيد الحياة لإنسان يحتاجها.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="openModal('donateModal')">
+          <span>❤️</span> سجّل كمتبرع
+        </button>
+        <button class="btn-secondary" onclick="openModal('requestModal')">
+          <span>🔍</span> ابحث عن متبرع
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="1240">0</span>
+          <span class="stat-label">متبرع مسجّل</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="340">0</span>
+          <span class="stat-label">روح أُنقذت</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="8">0</span>
+          <span class="stat-label">فصائل دم</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="drop-container">
+        <div class="blood-drop">
+          <div class="drop-inner">
+            <span class="drop-icon">🩸</span>
+          </div>
+          <div class="drop-ring ring-1"></div>
+          <div class="drop-ring ring-2"></div>
+          <div class="drop-ring ring-3"></div>
+        </div>
+        <div class="floating-badges">
+          <div class="float-badge badge-a-pos">A+</div>
+          <div class="float-badge badge-b-neg">B-</div>
+          <div class="float-badge badge-o-pos">O+</div>
+          <div class="float-badge badge-ab">AB</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>اكتشف المزيد</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">خطوات بسيطة</span>
+        <h2 class="section-title">كيف يعمل التبرع؟</h2>
+        <p class="section-desc">عملية التبرع آمنة وسهلة وتستغرق أقل من ساعة</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" data-step="1">
+          <div class="step-icon-wrap">
+            <div class="step-icon">📋</div>
+          </div>
+          <div class="step-number">01</div>
+          <h3>سجّل بياناتك</h3>
+          <p>أدخل معلوماتك الشخصية وفصيلة دمك في النموذج البسيط</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card" data-step="2">
+          <div class="step-icon-wrap">
+            <div class="step-icon">📞</div>
+          </div>
+          <div class="step-number">02</div>
+          <h3>يتم التواصل معك</h3>
+          <p>سيتواصل معك من يحتاج دمك مباشرةً عبر رقم هاتفك</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card" data-step="3">
+          <div class="step-icon-wrap">
+            <div class="step-icon">🏥</div>
+          </div>
+          <div class="step-number">03</div>
+          <h3>تبرّع في المستشفى</h3>
+          <p>توجه للمستشفى وتبرع بالدم بإشراف طبي متخصص</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card" data-step="4">
+          <div class="step-icon-wrap">
+            <div class="step-icon">💪</div>
+          </div>
+          <div class="step-number">04</div>
+          <h3>أنقذت روحاً</h3>
+          <p>تبرعك بوحدة دم واحدة قد ينقذ حياة إنسان بكاملها</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOOD TYPES ===== -->
+  <section class="blood-types" id="blood-types">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">فصائل الدم</span>
+        <h2 class="section-title">ابحث حسب فصيلة الدم</h2>
+        <p class="section-desc">اختر فصيلة الدم لمعرفة المتبرعين المتاحين</p>
+      </div>
+      <div class="blood-types-grid" id="bloodTypesGrid">
+        <!-- Generated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DONORS LIST ===== -->
+  <section class="donors-section" id="donors">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">أبطالنا</span>
+        <h2 class="section-title">المتبرعون المتاحون</h2>
+        <p class="section-desc">هؤلاء الأبطال على استعداد لإنقاذ حياتك</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label>فصيلة دم المريض:</label>
+          <select id="filterBloodType" onchange="filterDonors()">
+            <option value="all">جميع الفصائل</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>المدينة:</label>
+          <select id="filterCity" onchange="filterDonors()">
+            <option value="all">جميع المدن</option>
+            <option value="الرياض">الرياض</option>
+            <option value="جدة">جدة</option>
+            <option value="مكة">مكة المكرمة</option>
+            <option value="المدينة">المدينة المنورة</option>
+            <option value="الدمام">الدمام</option>
+            <option value="القاهرة">القاهرة</option>
+            <option value="الاسكندرية">الإسكندرية</option>
+            <option value="بغداد">بغداد</option>
+            <option value="دمشق">دمشق</option>
+          </select>
+        </div>
+        <div class="search-group">
+          <input type="text" id="searchDonor" placeholder="🔍 ابحث باسم المتبرع..." oninput="filterDonors()" />
+        </div>
+      </div>
+
+      <div class="donors-grid" id="donorsGrid">
+        <!-- Generated by JS -->
+      </div>
+      <div class="no-results" id="noResults" style="display:none;">
+        <span>😔</span>
+        <p>لا يوجد متبرعون بهذا الاختيار حالياً</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REQUESTS BOARD ===== -->
+  <section class="requests-section" id="requests">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">طلبات عاجلة</span>
+        <h2 class="section-title">لوحة طلبات الدم</h2>
+        <p class="section-desc">طلبات حقيقية من مرضى يحتاجون مساعدتك الآن</p>
+      </div>
+      <div class="requests-grid" id="requestsGrid"></div>
+      <div class="no-results" id="noRequests">
+        <span>📋</span>
+        <p>لا توجد طلبات دم حالياً<br/><small>كن أول من يُسجّل طلباً عبر زر «طلب دم» في الأعلى</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EMERGENCY BANNER ===== -->
+  <section class="emergency-banner">
+    <div class="container">
+      <div class="emergency-content">
+        <div class="emergency-icon">🚨</div>
+        <div class="emergency-text">
+          <h3>حالة طارئة؟</h3>
+          <p>إذا كنت في حاجة عاجلة للدم، أرسل طلبك الآن وسنتواصل مع أقرب متبرع</p>
+        </div>
+        <button class="btn-emergency" onclick="openModal('requestModal')">أرسل طلب عاجل</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">معلومات</span>
+        <h2 class="section-title">أسئلة شائعة</h2>
+        <p class="section-desc">كل ما تحتاج معرفته قبل التبرع</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <!-- Generated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-drop">🩸</span>
+            <span class="logo-text">قطرة <span class="logo-accent">دم</span></span>
+          </div>
+          <p>منصة تطوعية لربط المتبرعين بالدم بمن يحتاجهم. معاً ننقذ أرواحاً.</p>
+        </div>
+        <div class="footer-links">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#donors">المتبرعون</a></li>
+            <li><a href="#how-it-works">كيف يعمل</a></li>
+            <li><a href="#faq">أسئلة شائعة</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>تواصل معنا</h4>
+          <p>📧 contact@bloodconnect.dz</p>
+          <p>📞 +213 XX XX XX XX</p>
+          <div class="social-links">
+            <a href="#" class="social-btn tooltip" data-tip="قريباً">𝕏</a>
+            <a href="#" class="social-btn tooltip" data-tip="قريباً">f</a>
+            <a href="#" class="social-btn tooltip" data-tip="قريباً">📷</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 قطرة دم · جميع الحقوق محفوظة · صُنع بـ ❤️ لأجل الإنسانية</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MODAL: DONATE ===== -->
+  <div class="modal-overlay" id="donateModal" onclick="closeModal('donateModal', event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('donateModal')">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">❤️</div>
+        <h2>سجّل كمتبرع</h2>
+        <p>بياناتك ستُعرض للأشخاص الذين يحتاجون مساعدتك</p>
+      </div>
+      <form class="modal-form" id="donateForm" onsubmit="submitDonorForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="donorName">الاسم الكامل *</label>
+            <input type="text" id="donorName" placeholder="أدخل اسمك الكامل" required />
+          </div>
+          <div class="form-group">
+            <label for="donorAge">العمر *</label>
+            <input type="number" id="donorAge" placeholder="عمرك" min="18" max="65" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="donorBlood">فصيلة الدم *</label>
+            <select id="donorBlood" required>
+              <option value="">اختر فصيلة دمك</option>
+              <option value="A+">A+</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+              <option value="O+">O+</option>
+              <option value="O-">O-</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="donorGender">الجنس *</label>
+            <select id="donorGender" required>
+              <option value="">اختر</option>
+              <option value="ذكر">ذكر</option>
+              <option value="أنثى">أنثى</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="donorCity">المدينة *</label>
+            <select id="donorCity" required>
+              <option value="">اختر مدينتك</option>
+              <option value="الرياض">الرياض</option>
+              <option value="جدة">جدة</option>
+              <option value="مكة">مكة المكرمة</option>
+              <option value="المدينة">المدينة المنورة</option>
+              <option value="الدمام">الدمام</option>
+              <option value="القاهرة">القاهرة</option>
+              <option value="الاسكندرية">الإسكندرية</option>
+              <option value="بغداد">بغداد</option>
+              <option value="دمشق">دمشق</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="donorPhone">رقم الهاتف *</label>
+            <input type="tel" id="donorPhone" placeholder="05xxxxxxxx" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="donorLastDonate">آخر تبرع بالدم</label>
+          <input type="date" id="donorLastDonate" />
+        </div>
+        <div class="form-checkbox">
+          <input type="checkbox" id="donorConsent" required />
+          <label for="donorConsent">أوافق على مشاركة بياناتي مع من يحتاجون التبرع ✓</label>
+        </div>
+        <button type="submit" class="btn-submit">🩸 تسجيل كمتبرع</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== MODAL: REQUEST ===== -->
+  <div class="modal-overlay" id="requestModal" onclick="closeModal('requestModal', event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('requestModal')">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">🆘</div>
+        <h2>طلب تبرع بالدم</h2>
+        <p>أرسل طلبك وسنتواصل مع المتبرعين المناسبين</p>
+      </div>
+      <form class="modal-form" id="requestForm" onsubmit="submitRequestForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reqName">اسم المريض *</label>
+            <input type="text" id="reqName" placeholder="اسم المريض" required />
+          </div>
+          <div class="form-group">
+            <label for="reqBlood">فصيلة الدم المطلوبة *</label>
+            <select id="reqBlood" required>
+              <option value="">اختر الفصيلة</option>
+              <option value="A+">A+</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+              <option value="O+">O+</option>
+              <option value="O-">O-</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reqUnits">عدد الوحدات المطلوبة *</label>
+            <input type="number" id="reqUnits" placeholder="عدد الوحدات" min="1" max="10" required />
+          </div>
+          <div class="form-group">
+            <label for="reqUrgency">مستوى الأولوية *</label>
+            <select id="reqUrgency" required>
+              <option value="">اختر</option>
+              <option value="عاجل">🔴 عاجل جداً</option>
+              <option value="متوسط">🟡 متوسط</option>
+              <option value="عادي">🟢 عادي</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reqHospital">اسم المستشفى *</label>
+            <input type="text" id="reqHospital" placeholder="اسم المستشفى" required />
+          </div>
+          <div class="form-group">
+            <label for="reqCity">المدينة *</label>
+            <select id="reqCity" required>
+              <option value="">اختر المدينة</option>
+              <option value="الرياض">الرياض</option>
+              <option value="جدة">جدة</option>
+              <option value="مكة">مكة المكرمة</option>
+              <option value="المدينة">المدينة المنورة</option>
+              <option value="الدمام">الدمام</option>
+              <option value="القاهرة">القاهرة</option>
+              <option value="الاسكندرية">الإسكندرية</option>
+              <option value="بغداد">بغداد</option>
+              <option value="دمشق">دمشق</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="reqContact">رقم التواصل *</label>
+          <input type="tel" id="reqContact" placeholder="رقم هاتف للتواصل" required />
+        </div>
+        <div class="form-group">
+          <label for="reqNotes">ملاحظات إضافية</label>
+          <textarea id="reqNotes" placeholder="أي معلومات إضافية تساعد المتبرع..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-submit btn-request-submit">🆘 إرسال الطلب</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== SUCCESS TOAST ===== -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✅</span>
+    <span class="toast-msg" id="toastMsg">تم بنجاح!</span>
+  </div>
+
+  <!-- ===== DONOR DETAIL MODAL ===== -->
+  <div class="modal-overlay" id="donorDetailModal" onclick="closeModal('donorDetailModal', event)">
+    <div class="modal-box modal-small">
+      <button class="modal-close" onclick="closeModal('donorDetailModal')">✕</button>
+      <div id="donorDetailContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
